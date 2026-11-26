@@ -1,0 +1,29 @@
+# .NET build output
+**/bin/
+**/obj/
+/.dotnet/
+
+# Local IDE and user-specific files
+/.vs/
+/.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Runtime data generated beside the executable
+**/tasks-wpf.json
+**/ui-settings.json
+
+# Local release packages and self-contained runtime files
+/release/
+*.pdb
+
+# Logs and temporary files
+*.log
+*.tmp
+Thumbs.db
+Desktop.ini
+
+# Local agent/tool files
+/.agents/
