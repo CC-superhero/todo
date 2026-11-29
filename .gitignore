@@ -19,6 +19,10 @@
 /release/
 *.pdb
 
+# Latest directly usable application package
+/app/*
+!/app/桌面待办.exe
+
 # Logs and temporary files
 *.log
 *.tmp

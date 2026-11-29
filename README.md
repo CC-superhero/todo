@@ -2,6 +2,16 @@
 
 一个适合个人使用的 Windows 桌面待办工具。应用以透明窗口显示在桌面右上角，不会持续置于其他软件窗口之上。
 
+## 直接使用
+
+如果只想使用软件，不需要安装 .NET 或编译源码：
+
+1. 在 GitHub 页面点击 `Code`，选择 `Download ZIP`。
+2. 解压后进入 `app` 文件夹。
+3. 双击 `桌面待办.exe` 即可运行。
+
+`app\桌面待办.exe` 是 Windows x64 自包含单文件版本。首次运行时，程序会在 EXE 所在目录生成待办数据和界面设置文件。
+
 ## 功能
 
 - 新增、完成、删除待办事项
@@ -18,6 +28,7 @@
 ## 目录
 
 ```text
+app/                         可直接运行的最新单文件 EXE
 TodoDeskWpf/                 WPF 源码
 docs/                        使用、开发和发布说明
 start_todo.bat               开发版可见窗口启动脚本
@@ -47,10 +58,11 @@ dotnet build .\TodoDeskWpf\TodoDeskWpf.csproj -c Release
 .\publish_single_file_exe.bat
 ```
 
-脚本生成 Windows x64 自包含单文件版本，发布结果写入 `release\单文件EXE发布`。该目录和所有 EXE/ZIP 不进入普通 Git 提交，适合放到 GitHub Release 或单独发送。
+脚本生成 Windows x64 自包含单文件版本，发布结果写入 `release\单文件EXE发布`。本地发布目录和 ZIP 不进入 Git；需要更新仓库中的可运行版本时，将最新 EXE 复制到 `app\桌面待办.exe` 后再提交。
 
 更完整的说明见：
 
 - [使用说明](docs/使用说明.md)
 - [开发说明](docs/开发说明.md)
 - [发布说明](docs/发布说明.md)
+- [简历项目描述](docs/简历项目描述.md)
